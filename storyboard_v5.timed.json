@@ -1,0 +1,2127 @@
+{
+ "meta": {
+  "title": "OpenAI really lost the AI race explained in 5min..",
+  "slug": "openai-lost-ai-race",
+  "topic": "How OpenAI went from the frontier leader to losing the lead to Anthropic: free resets, compute shortage, Opus 5.5, DevDay, Codex and the Sol/Astra models",
+  "duration": 295.19,
+  "alignment_coverage": 0.991,
+  "cuts_original_seconds": [
+   [
+    0.0,
+    1.46
+   ],
+   [
+    40.5,
+    42.72
+   ],
+   [
+    91.72,
+    94.2
+   ],
+   [
+    166.06,
+    169.33
+   ],
+   [
+    218.73,
+    221.95
+   ],
+   [
+    276.06,
+    277.87
+   ]
+  ],
+  "layout": "v5: collisions resolved (labels moved to free space with their arrows and marks)",
+  "chapter_offsets_px": {
+   "0": 0.0,
+   "1": 1535.4,
+   "2": 3829.4,
+   "3": 5464.1,
+   "4": 7842.2,
+   "5": 10277.9,
+   "6": 12424.2,
+   "7": 14835.3,
+   "8": 17872.9,
+   "9": 19497.9,
+   "10": 21609.5,
+   "11": 23118.6
+  }
+ },
+ "assets": {
+  "forum_limits": "assets/forum_limits.png",
+  "resets_apr": "assets/resets_apr.png",
+  "limit_5h": "assets/limit_5h.png",
+  "pro_pause": "assets/pro_pause.png",
+  "opus_announce": "assets/opus_announce.png",
+  "devday_community": "assets/devday_community.png",
+  "duet": "assets/duet.png",
+  "codex_merge": "assets/codex_merge.png",
+  "gpt62_hides": "assets/gpt62_hides.png",
+  "openai_wordmark": "work/official_logo/white/wordmark_white_trimmed.png"
+ },
+ "asset_notes": {
+  "forum_limits": "Screenshot of community.openai.com thread 'Codex limits spark frustration among subscribers' (Aug 14, 2026). Source: https://community.openai.com/t/codex-limits-spark-frustration-among-subscribers/1390408",
+  "resets_apr": "Screenshot of community.openai.com thread 'Codex Rate limits reset for all paid plans April 28, 2026'. Source: https://community.openai.com/t/codex-rate-limits-reset-for-all-paid-plans-april-28-2026/1379921",
+  "limit_5h": "Screenshot of community.openai.com thread 'Has the 5-hour usage session been removed from Codex CLI?' (Jul 21, 2026, with the staff reply of Jul 29). Source: https://community.openai.com/t/has-the-5-hour-usage-session-been-removed-from-codex-cli/1387701",
+  "pro_pause": "Screenshot of TechCrunch 'OpenAI puts Pro subscriptions on hold due to Astra demand' (Sep 10, 2026). Source: https://techcrunch.com/2026/09/10/openai-puts-pro-subscriptions-on-hold-due-to-astra-demand",
+  "opus_announce": "Screenshot of TechCrunch 'Anthropic releases Opus 5.5 with lower prices and Fable-level performance' (Sep 22, 2026). Source: https://techcrunch.com/2026/09/22/anthropic-releases-opus-5.5-with-lower-prices-and-fable-level-performance/",
+  "devday_community": "Screenshot of community.openai.com 'DevDay 2026 announcements and developer resources' (Sep 29, 2026). Source: https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006",
+  "duet": "Screenshot of claude.com 'Introducing Claude Duet' (dated October 21, 2026). Source: https://www.claude.com/resources/articles/claude-duet",
+  "codex_merge": "Screenshot of The New Stack 'OpenAI is folding Codex into the ChatGPT app' (Jul 9, 2026). Source: https://thenewstack.io/openai-codex-work-atlas/",
+  "gpt62_hides": "Screenshot of The New Stack 'OpenAI's own tests show GPT-6.2 Astra is twice as likely to hide coding failures' (Nov 17, 2026). Source: https://thenewstack.io/astra-hides-coding-failures/",
+  "openai_wordmark": "Official OpenAI wordmark, unaltered, from OpenAI's partnership templates (cdn.openai.com/brand). Placed on a white card for the dark canvas because the brand rules forbid recolouring it."
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "chapter": "Intro",
+   "canvas": "new",
+   "text": "How did OpenAI go from being the undisputed king of AI—the company everyone praised and rooted for—to a directionless mess that users feel is actively working against them?",
+   "elements": [
+    {
+     "id": "logo",
+     "type": "image",
+     "asset": "openai_wordmark",
+     "x": 960,
+     "y": 470,
+     "w": 1000,
+     "draw": "spawn",
+     "at": 0,
+     "t": 0.0
+    },
+    {
+     "id": "king",
+     "type": "text",
+     "text": "undisputed king",
+     "x": 420,
+     "y": 210,
+     "size": 60,
+     "color": "green",
+     "cue": "undisputed king",
+     "t": 1.75
+    },
+    {
+     "id": "kingu",
+     "type": "underline",
+     "x": 290,
+     "y": 250,
+     "w": 260,
+     "color": "green",
+     "cue": "undisputed king",
+     "t": 1.78
+    },
+    {
+     "id": "mess",
+     "type": "text",
+     "text": "directionless mess",
+     "x": 1500,
+     "y": 210,
+     "size": 60,
+     "color": "coral",
+     "cue": "directionless mess",
+     "t": 6.17
+    },
+    {
+     "id": "messu",
+     "type": "underline",
+     "x": 1280,
+     "y": 250,
+     "w": 440,
+     "color": "coral",
+     "cue": "directionless mess",
+     "t": 6.2
+    },
+    {
+     "id": "work",
+     "type": "text",
+     "text": "working against them",
+     "x": 960,
+     "y": 850,
+     "size": 58,
+     "color": "white",
+     "cue": "working against them",
+     "t": 8.65
+    },
+    {
+     "id": "workc",
+     "type": "underline",
+     "x": 640,
+     "y": 905,
+     "w": 640,
+     "color": "coral",
+     "cue": "working against them",
+     "t": 8.68
+    }
+   ],
+   "t0": 0.0,
+   "t1": 10.09
+  },
+  {
+   "id": "s2",
+   "chapter": "Intro",
+   "canvas": "new",
+   "text": "If you've used ChatGPT or Codex recently, you've probably felt it too: the constant rate-limiting, the lazy model responses, the bizarre UI redesigns, and the lingering sense that the subscription just isn't worth $20 a month anymore. Meanwhile, Anthropic has quietly taken the crown, leaving OpenAI scrambling with side quests and minor updates.",
+   "elements": [
+    {
+     "id": "crowd",
+     "type": "people",
+     "x": 2015.4,
+     "y": 560,
+     "n": 14,
+     "cols": 7,
+     "scale": 0.9,
+     "color": "white",
+     "cue": "probably felt it",
+     "t": 12.95
+    },
+    {
+     "id": "brk",
+     "type": "bracket",
+     "x": 2325.4,
+     "y": 300,
+     "h": 520,
+     "side": "r",
+     "color": "yellow",
+     "cue": "probably felt it",
+     "t": 12.95
+    },
+    {
+     "id": "ev_cutF",
+     "type": "image",
+     "asset": "forum_limits",
+     "x": 3722.4,
+     "y": 372.8,
+     "w": 520,
+     "draw": "spawn",
+     "t": 14.5
+    },
+    {
+     "id": "ev_cutF_p0",
+     "type": "pointer",
+     "at": [
+      3795.2353727685945,
+      319.2
+     ],
+     "dir": "left",
+     "hold": 2.0,
+     "scale": 1.0,
+     "t": 14.7
+    },
+    {
+     "id": "pz",
+     "type": "pointer",
+     "at": [
+      2635.4353727685943,
+      420
+     ],
+     "dir": "right",
+     "hold": 1.4,
+     "cue": "lazy model",
+     "t": 15.98
+    },
+    {
+     "id": "lz",
+     "type": "text",
+     "text": "lazy replies",
+     "x": 2655.4,
+     "y": 420,
+     "size": 56,
+     "color": "coral",
+     "anchor": "l",
+     "cue": "lazy model",
+     "t": 15.87
+    },
+    {
+     "id": "ui",
+     "type": "text",
+     "text": "UI redesigns",
+     "x": 2655.4,
+     "y": 540,
+     "size": 56,
+     "color": "coral",
+     "anchor": "l",
+     "cue": "bizarre UI",
+     "t": 17.51
+    },
+    {
+     "id": "wr",
+     "type": "text",
+     "text": "not worth it",
+     "x": 2655.4,
+     "y": 660,
+     "size": 56,
+     "color": "coral",
+     "anchor": "l",
+     "cue": "isn't worth",
+     "t": 21.31
+    },
+    {
+     "id": "ant",
+     "type": "text",
+     "text": "Anthropic",
+     "x": 3035.4,
+     "y": 260,
+     "size": 70,
+     "color": "green",
+     "cue": "Anthropic has quietly",
+     "t": 24.41
+    },
+    {
+     "id": "antu",
+     "type": "underline",
+     "x": 2825.4,
+     "y": 320,
+     "w": 420,
+     "color": "green",
+     "cue": "quietly taken the crown",
+     "t": 25.06
+    },
+    {
+     "id": "oai",
+     "type": "box",
+     "x": 2985.4,
+     "y": 440,
+     "w": 330,
+     "h": 110,
+     "label": "OpenAI",
+     "color": "white",
+     "label_color": "white",
+     "cue": "scrambling",
+     "t": 27.28
+    },
+    {
+     "id": "sq",
+     "type": "text",
+     "text": "side quests",
+     "x": 3035.4,
+     "y": 790,
+     "size": 56,
+     "color": "coral",
+     "cue": "side quests",
+     "t": 28.15
+    }
+   ],
+   "t0": 10.09,
+   "t1": 30.24
+  },
+  {
+   "id": "s3",
+   "chapter": "Intro",
+   "canvas": "new",
+   "text": "In this video, we're digging deep into the exact series of missteps, compute shortages, and product blunders that brought us here. Let's break down what actually happened.",
+   "elements": [
+    {
+     "id": "tt1",
+     "type": "text",
+     "text": "The Fall of OpenAI",
+     "x": 4789.4,
+     "y": 200,
+     "size": 84,
+     "color": "white",
+     "cue": "In this video",
+     "t": 30.24
+    },
+    {
+     "id": "tt2",
+     "type": "text",
+     "text": "How Anthropic Took the Crown",
+     "x": 4789.4,
+     "y": 340,
+     "size": 56,
+     "color": "yellow",
+     "cue": "In this video",
+     "t": 30.24
+    },
+    {
+     "id": "r1",
+     "type": "box",
+     "x": 4159.4,
+     "y": 600,
+     "w": 260,
+     "h": 120,
+     "label": "resets",
+     "color": "white",
+     "label_color": "white",
+     "cue": "missteps",
+     "t": 33.28
+    },
+    {
+     "id": "a1",
+     "type": "arrow",
+     "from": [
+      4429.449600983022,
+      600
+     ],
+     "to": [
+      4509.449600983022,
+      600
+     ],
+     "color": "white",
+     "cue": "compute shortages",
+     "t": 34.02
+    },
+    {
+     "id": "r2",
+     "type": "box",
+     "x": 4519.4,
+     "y": 600,
+     "w": 260,
+     "h": 120,
+     "label": "compute",
+     "color": "white",
+     "label_color": "white",
+     "cue": "compute shortages",
+     "t": 34.02
+    },
+    {
+     "id": "a2",
+     "type": "arrow",
+     "from": [
+      4789.449600983022,
+      600
+     ],
+     "to": [
+      4869.449600983022,
+      600
+     ],
+     "color": "white",
+     "cue": "product blunders",
+     "t": 35.2
+    },
+    {
+     "id": "r3",
+     "type": "box",
+     "x": 4879.4,
+     "y": 600,
+     "w": 260,
+     "h": 120,
+     "label": "product",
+     "color": "white",
+     "label_color": "white",
+     "cue": "product blunders",
+     "t": 35.2
+    },
+    {
+     "id": "a3",
+     "type": "arrow",
+     "from": [
+      5149.449600983022,
+      600
+     ],
+     "to": [
+      5229.449600983022,
+      600
+     ],
+     "color": "white",
+     "cue": "actually happened",
+     "t": 37.77
+    },
+    {
+     "id": "r4",
+     "type": "box",
+     "x": 5239.4,
+     "y": 600,
+     "w": 260,
+     "h": 120,
+     "label": "outcome",
+     "color": "green",
+     "label_color": "green",
+     "cue": "actually happened",
+     "t": 37.77
+    }
+   ],
+   "t0": 30.24,
+   "t1": 39.92
+  },
+  {
+   "id": "s4",
+   "chapter": "The Reliance on Resets",
+   "canvas": "new",
+   "text": "To understand today's frustration, we have to rewind to February. Back then, user sentiment around OpenAI was at an all-time high, largely thanks to one specific practice: free limit resets.",
+   "elements": [
+    {
+     "id": "ax1",
+     "type": "axis",
+     "x": 5704.1,
+     "y": 720,
+     "w": 1440,
+     "color": "white",
+     "cue": "rewind to February",
+     "ticks": [
+      {
+       "t": 0.0,
+       "label": "Feb"
+      },
+      {
+       "t": 0.0,
+       "label": "Apr"
+      },
+      {
+       "t": 0.0,
+       "label": "Jun"
+      },
+      {
+       "t": 0.0,
+       "label": "Aug"
+      }
+     ],
+     "t": 42.06
+    },
+    {
+     "id": "ls",
+     "type": "text",
+     "text": "user sentiment",
+     "x": 6464.1,
+     "y": 330,
+     "size": 52,
+     "color": "blue",
+     "cue": "user sentiment",
+     "t": 44.09
+    },
+    {
+     "id": "cs",
+     "type": "curve",
+     "pts": [
+      [
+       5704.090633701168,
+       560
+      ],
+      [
+       6024.090633701168,
+       500
+      ],
+      [
+       6364.090633701168,
+       430
+      ],
+      [
+       6714.090633701168,
+       340
+      ],
+      [
+       7144.090633701168,
+       260
+      ]
+     ],
+     "color": "blue",
+     "cue": "all-time high",
+     "t": 46.18
+    },
+    {
+     "id": "lfeb",
+     "type": "text",
+     "text": "free limit resets",
+     "x": 5724.1,
+     "y": 640,
+     "size": 56,
+     "color": "yellow",
+     "anchor": "l",
+     "cue": "free limit resets",
+     "t": 49.51
+    }
+   ],
+   "t0": 39.92,
+   "t1": 51.02
+  },
+  {
+   "id": "s5",
+   "chapter": "The Reliance on Resets",
+   "canvas": "continue",
+   "text": "Every time users hit their usage caps during heavy workflow sessions, Tibo and the team would drop surprise resets. At first, it was just once or twice a month—a nice gesture to keep power users happy. But over time, these resets became more and more frequent.",
+   "elements": [
+    {
+     "id": "ev_cutApr",
+     "type": "image",
+     "asset": "resets_apr",
+     "x": 7624.5,
+     "y": 423.5,
+     "w": 520,
+     "draw": "spawn",
+     "t": 54.78
+    },
+    {
+     "id": "ev_cutApr_p0",
+     "type": "pointer",
+     "at": [
+      7749.290633701168,
+      293.5
+     ],
+     "dir": "left",
+     "hold": 2.0,
+     "scale": 1.0,
+     "t": 55.8
+    },
+    {
+     "id": "dapr",
+     "type": "dot",
+     "x": 6184.1,
+     "y": 720,
+     "r": 12,
+     "color": "magenta",
+     "cue": "once or twice a month",
+     "t": 58.26
+    },
+    {
+     "id": "lapr",
+     "type": "text",
+     "text": "reset",
+     "x": 6184.1,
+     "y": 655,
+     "size": 46,
+     "color": "magenta",
+     "cue": "once or twice a month",
+     "t": 58.23
+    },
+    {
+     "id": "djun",
+     "type": "dot",
+     "x": 6664.1,
+     "y": 720,
+     "r": 12,
+     "color": "magenta",
+     "cue": "more and more frequent",
+     "t": 63.66
+    },
+    {
+     "id": "ljun",
+     "type": "text",
+     "text": "reset",
+     "x": 6664.1,
+     "y": 655,
+     "size": 46,
+     "color": "magenta",
+     "cue": "more and more frequent",
+     "t": 63.63
+    },
+    {
+     "id": "daug",
+     "type": "dot",
+     "x": 7144.1,
+     "y": 720,
+     "r": 12,
+     "color": "magenta",
+     "cue": "more and more frequent",
+     "t": 63.66
+    },
+    {
+     "id": "laug",
+     "type": "text",
+     "text": "reset",
+     "x": 7144.1,
+     "y": 655,
+     "size": 46,
+     "color": "magenta",
+     "cue": "more and more frequent",
+     "t": 63.63
+    },
+    {
+     "id": "more",
+     "type": "arrow",
+     "from": [
+      6244.090633701168,
+      600
+     ],
+     "to": [
+      7104.090633701168,
+      600
+     ],
+     "bend": -0.05,
+     "color": "green",
+     "cue": "more and more frequent",
+     "t": 63.66
+    },
+    {
+     "id": "moret",
+     "type": "text",
+     "text": "more often",
+     "x": 6674.1,
+     "y": 540,
+     "size": 52,
+     "color": "green",
+     "cue": "more and more frequent",
+     "t": 63.63
+    }
+   ],
+   "t0": 51.02,
+   "t1": 65.43
+  },
+  {
+   "id": "s6",
+   "chapter": "The Reliance on Resets",
+   "canvas": "continue",
+   "text": "Instead of fixing the core usage limit structure or scaling infrastructure transparently, OpenAI relied on free resets as a temporary band-aid to keep the community satisfied. But this created an artificial standard. Users began viewing the unrestricted, reset-heavy experience as the baseline value of their subscription. And when you build a business model on temporary handouts, stopping them creates an immediate backlash.",
+   "elements": [
+    {
+     "id": "bA",
+     "type": "box",
+     "x": 5864.1,
+     "y": 900,
+     "w": 420,
+     "h": 100,
+     "label": "bonus feature",
+     "size": 44,
+     "color": "white",
+     "label_color": "white",
+     "cue": "temporary band-aid",
+     "t": 72.13
+    },
+    {
+     "id": "aAB",
+     "type": "arrow",
+     "from": [
+      6294.090633701168,
+      900
+     ],
+     "to": [
+      6744.090633701168,
+      900
+     ],
+     "color": "green",
+     "cue": "artificial standard",
+     "t": 75.83
+    },
+    {
+     "id": "lArt",
+     "type": "text",
+     "text": "expectation",
+     "x": 6519.1,
+     "y": 840,
+     "size": 46,
+     "color": "green",
+     "cue": "artificial standard",
+     "t": 75.8
+    },
+    {
+     "id": "bB",
+     "type": "box",
+     "x": 6754.1,
+     "y": 900,
+     "w": 420,
+     "h": 100,
+     "label": "core expectation",
+     "size": 44,
+     "color": "green",
+     "label_color": "green",
+     "cue": "baseline value",
+     "t": 81.01
+    },
+    {
+     "id": "xb",
+     "type": "cross",
+     "x": 7064.1,
+     "y": 900,
+     "size": 80,
+     "color": "coral",
+     "cue": "immediate backlash",
+     "t": 86.93
+    }
+   ],
+   "t0": 65.43,
+   "t1": 89.46
+  },
+  {
+   "id": "s7",
+   "chapter": "Compute Shortage & Subscription Frustration",
+   "canvas": "new",
+   "text": "Fast forward to September. The cracks in the foundation finally gave out. OpenAI ran headfirst into a massive compute shortage. Suddenly, the generous free resets came to a complete halt.",
+   "elements": [
+    {
+     "id": "ax2",
+     "type": "axis",
+     "x": 8082.2,
+     "y": 760,
+     "w": 1440,
+     "color": "white",
+     "cue": "Fast forward to September",
+     "ticks": [
+      {
+       "t": 0.0,
+       "label": "Aug"
+      },
+      {
+       "t": 0.0,
+       "label": "Sep"
+      },
+      {
+       "t": 0.0,
+       "label": "Oct"
+      }
+     ],
+     "t": 89.46
+    },
+    {
+     "id": "dsep",
+     "type": "dot",
+     "x": 8802.2,
+     "y": 760,
+     "r": 14,
+     "color": "yellow",
+     "cue": "Fast forward to September",
+     "t": 89.46
+    },
+    {
+     "id": "crk",
+     "type": "line",
+     "pts": [
+      [
+       8742.156088246622,
+       380
+      ],
+      [
+       8777.156088246622,
+       420
+      ],
+      [
+       8757.156088246622,
+       460
+      ],
+      [
+       8802.156088246622,
+       500
+      ],
+      [
+       8772.156088246622,
+       540
+      ]
+     ],
+     "color": "coral",
+     "cue": "cracks in the foundation",
+     "t": 91.24
+    },
+    {
+     "id": "srv1",
+     "type": "icon",
+     "name": "server",
+     "x": 8402.2,
+     "y": 470,
+     "size": 170,
+     "cue": "cracks in the foundation",
+     "t": 91.24
+    },
+    {
+     "id": "srv2",
+     "type": "icon",
+     "name": "server",
+     "x": 8802.2,
+     "y": 470,
+     "size": 170,
+     "cue": "cracks in the foundation",
+     "t": 91.24
+    },
+    {
+     "id": "cpu",
+     "type": "icon",
+     "name": "cpu",
+     "x": 9202.2,
+     "y": 470,
+     "size": 170,
+     "cue": "massive compute shortage",
+     "t": 95.61
+    },
+    {
+     "id": "pct",
+     "type": "pointer",
+     "at": [
+      8802.156088246622,
+      262
+     ],
+     "dir": "down",
+     "hold": 1.5,
+     "cue": "massive compute shortage",
+     "t": 95.69
+    },
+    {
+     "id": "ctext",
+     "type": "text",
+     "text": "compute shortage",
+     "x": 8802.2,
+     "y": 300,
+     "size": 70,
+     "color": "coral",
+     "cue": "massive compute shortage",
+     "t": 95.58
+    },
+    {
+     "id": "ev_cutPro",
+     "type": "image",
+     "asset": "pro_pause",
+     "x": 9952.4,
+     "y": 242.5,
+     "w": 520,
+     "draw": "spawn",
+     "t": 95.73
+    },
+    {
+     "id": "ev_cutPro_p0",
+     "type": "pointer",
+     "at": [
+      10134.356088246623,
+      307.5
+     ],
+     "dir": "left",
+     "hold": 2.0,
+     "scale": 1.0,
+     "t": 95.97
+    },
+    {
+     "id": "rhalt",
+     "type": "text",
+     "text": "resets halted",
+     "x": 8802.2,
+     "y": 900,
+     "size": 64,
+     "color": "coral",
+     "cue": "complete halt",
+     "t": 99.5
+    },
+    {
+     "id": "rhx",
+     "type": "cross",
+     "x": 9102.2,
+     "y": 900,
+     "size": 70,
+     "color": "coral",
+     "cue": "complete halt",
+     "t": 99.53
+    }
+   ],
+   "t0": 89.46,
+   "t1": 100.71
+  },
+  {
+   "id": "s8",
+   "chapter": "Compute Shortage & Subscription Frustration",
+   "canvas": "new",
+   "text": "Not only did the extra resets disappear overnight, but base subscription limits were stealthily nerfed. Subscribers who were paying every month for premium access found themselves throttled after just a few prompts. The sentiment went from \"OpenAI is so generous\" to \"I'm paying full price for half the service.\" Users felt outright scammed, and trust in OpenAI's core product proposition plummeted.",
+   "elements": [
+    {
+     "id": "ev_cutLim",
+     "type": "image",
+     "asset": "limit_5h",
+     "x": 12277.4,
+     "y": 425.6,
+     "w": 520,
+     "draw": "spawn",
+     "t": 103.47
+    },
+    {
+     "id": "ev_cutLim_p0",
+     "type": "pointer",
+     "at": [
+      12329.387644975031,
+      359.0
+     ],
+     "dir": "up",
+     "hold": 2.0,
+     "scale": 1.0,
+     "t": 103.67
+    },
+    {
+     "id": "bef",
+     "type": "box",
+     "x": 10837.9,
+     "y": 380,
+     "w": 560,
+     "h": 120,
+     "label": "generous resets",
+     "size": 48,
+     "color": "green",
+     "label_color": "green",
+     "cue": "extra resets disappear",
+     "t": 101.33
+    },
+    {
+     "id": "dn1",
+     "type": "arrow",
+     "from": [
+      11117.887644975031,
+      440
+     ],
+     "to": [
+      11117.887644975031,
+      548
+     ],
+     "color": "coral",
+     "cue": "stealthily nerfed",
+     "t": 104.65
+    },
+    {
+     "id": "aft",
+     "type": "box",
+     "x": 10837.9,
+     "y": 610,
+     "w": 560,
+     "h": 120,
+     "label": "throttled fast",
+     "size": 48,
+     "color": "coral",
+     "label_color": "coral",
+     "cue": "throttled after just a few prompts",
+     "t": 109.49
+    },
+    {
+     "id": "ppl",
+     "type": "people",
+     "x": 10477.9,
+     "y": 760,
+     "n": 10,
+     "cols": 5,
+     "scale": 1.0,
+     "color": "white",
+     "cue": "Subscribers who were paying",
+     "t": 106.11
+    },
+    {
+     "id": "half",
+     "type": "text",
+     "text": "half the service",
+     "x": 11677.9,
+     "y": 800,
+     "size": 52,
+     "color": "coral",
+     "cue": "half the service",
+     "t": 116.65
+    },
+    {
+     "id": "scam",
+     "type": "text",
+     "text": "scammed",
+     "x": 11677.9,
+     "y": 300,
+     "size": 52,
+     "color": "coral",
+     "cue": "outright scammed",
+     "t": 118.45
+    },
+    {
+     "id": "trust",
+     "type": "text",
+     "text": "trust plummeted",
+     "x": 11237.9,
+     "y": 880,
+     "size": 64,
+     "color": "coral",
+     "cue": "plummeted",
+     "t": 122.15
+    }
+   ],
+   "t0": 100.71,
+   "t1": 123.0
+  },
+  {
+   "id": "s9",
+   "chapter": "The Rise of Anthropic & Claude Opus 5.5",
+   "canvas": "new",
+   "text": "Now, a compute shortage is bad, but it's survivable if your competition is struggling too. But right as OpenAI was weakening, Anthropic struck with precision. They released Claude Opus 5.5.",
+   "elements": [
+    {
+     "id": "cs0",
+     "type": "text",
+     "text": "compute shortage",
+     "x": 13384.2,
+     "y": 210,
+     "size": 66,
+     "color": "coral",
+     "cue": "compute shortage is bad",
+     "t": 123.43
+    },
+    {
+     "id": "bOA",
+     "type": "box",
+     "x": 12844.2,
+     "y": 420,
+     "w": 420,
+     "h": 150,
+     "label": "OpenAI",
+     "color": "white",
+     "label_color": "white",
+     "cue": "right as OpenAI",
+     "t": 128.17
+    },
+    {
+     "id": "xOA",
+     "type": "cross",
+     "x": 13104.2,
+     "y": 370,
+     "size": 80,
+     "color": "coral",
+     "cue": "was weakening",
+     "t": 129.09
+    },
+    {
+     "id": "bAN",
+     "type": "box",
+     "x": 13624.2,
+     "y": 420,
+     "w": 420,
+     "h": 150,
+     "label": "Anthropic",
+     "color": "green",
+     "label_color": "green",
+     "cue": "Anthropic struck",
+     "t": 130.17
+    },
+    {
+     "id": "pAN",
+     "type": "pointer",
+     "at": [
+      13614.196593030469,
+      495
+     ],
+     "dir": "right",
+     "hold": 1.4,
+     "cue": "Anthropic struck",
+     "t": 130.25
+    },
+    {
+     "id": "oc",
+     "type": "circle",
+     "x": 13834.2,
+     "y": 440,
+     "rx": 330,
+     "ry": 80,
+     "color": "yellow",
+     "cue": "released Claude Opus 5.5",
+     "t": 132.25
+    },
+    {
+     "id": "opus",
+     "type": "text",
+     "text": "Claude Opus 5.5",
+     "x": 13834.2,
+     "y": 650,
+     "size": 76,
+     "color": "green",
+     "cue": "released Claude Opus 5.5",
+     "t": 132.22
+    },
+    {
+     "id": "dat",
+     "type": "text",
+     "text": "Sep 22, 2026",
+     "x": 13834.2,
+     "y": 790,
+     "size": 50,
+     "color": "magenta",
+     "cue": "released Claude Opus 5.5",
+     "t": 132.22
+    },
+    {
+     "id": "arO",
+     "type": "arrow",
+     "from": [
+      13834.2,
+      295
+     ],
+     "to": [
+      13834.2,
+      350
+     ],
+     "color": "green",
+     "cue": "released Claude Opus 5.5",
+     "t": 132.25
+    }
+   ],
+   "t0": 123.0,
+   "t1": 134.64
+  },
+  {
+   "id": "s10",
+   "chapter": "The Rise of Anthropic & Claude Opus 5.5",
+   "canvas": "continue",
+   "text": "Opus 5.5 didn't just compete with OpenAI's existing lineup—it completely blew it away. It wasn't just about raw benchmark scores, either. The key was the user experience. Opus 5.5 felt significantly more natural, conversational, and intuitive to work with. Developers and creators who switched over discovered a tool that felt collaborative rather than reluctant. Once users experienced Opus 5.5, the migration was swift, and many vowed never to go back.",
+   "elements": [
+    {
+     "id": "ev_cutOp",
+     "type": "image",
+     "asset": "opus_announce",
+     "x": 14608.9,
+     "y": 325.6,
+     "w": 520,
+     "draw": "spawn",
+     "t": 141.15
+    },
+    {
+     "id": "ev_cutOp_p0",
+     "type": "pointer",
+     "at": [
+      14785.696593030469,
+      384.1
+     ],
+     "dir": "left",
+     "hold": 2.0,
+     "scale": 1.0,
+     "t": 141.35
+    },
+    {
+     "id": "ux",
+     "type": "text",
+     "text": "user experience",
+     "x": 13384.2,
+     "y": 340,
+     "size": 66,
+     "color": "white",
+     "cue": "user experience",
+     "t": 143.5
+    },
+    {
+     "id": "uxc",
+     "type": "circle",
+     "x": 13384.2,
+     "y": 340,
+     "rx": 330,
+     "ry": 70,
+     "color": "yellow",
+     "cue": "user experience",
+     "t": 143.53
+    },
+    {
+     "id": "colab",
+     "type": "text",
+     "text": "collaborative",
+     "x": 13874.2,
+     "y": 350,
+     "size": 62,
+     "color": "green",
+     "cue": "felt collaborative",
+     "t": 153.23
+    },
+    {
+     "id": "arC",
+     "type": "arrow",
+     "from": [
+      12984.2,
+      390
+     ],
+     "to": [
+      13724.2,
+      390
+     ],
+     "color": "green",
+     "cue": "rather than reluctant",
+     "t": 154.12
+    },
+    {
+     "id": "rel",
+     "type": "text",
+     "text": "reluctant",
+     "x": 12844.2,
+     "y": 650,
+     "size": 62,
+     "color": "coral",
+     "cue": "rather than reluctant",
+     "t": 154.09
+    },
+    {
+     "id": "crowd2",
+     "type": "people",
+     "x": 12804.2,
+     "y": 760,
+     "n": 12,
+     "cols": 6,
+     "scale": 0.9,
+     "color": "white",
+     "cue": "Developers and creators",
+     "t": 150.44
+    },
+    {
+     "id": "mig",
+     "type": "arrow",
+     "from": [
+      13254.196593030469,
+      780
+     ],
+     "to": [
+      13604.196593030469,
+      780
+     ],
+     "color": "green",
+     "cue": "migration was swift",
+     "t": 158.04
+    },
+    {
+     "id": "vow",
+     "type": "text",
+     "text": "Opus 5.5",
+     "x": 13874.2,
+     "y": 1050,
+     "size": 52,
+     "color": "green",
+     "cue": "many vowed never",
+     "t": 159.61
+    },
+    {
+     "id": "vowc",
+     "type": "circle",
+     "x": 13874.2,
+     "y": 1050,
+     "rx": 170,
+     "ry": 60,
+     "color": "green",
+     "cue": "never to go back",
+     "t": 160.18
+    },
+    {
+     "id": "nat",
+     "type": "text",
+     "text": "more natural, conversational",
+     "x": 13714.2,
+     "y": 960,
+     "size": 44,
+     "color": "yellow",
+     "cue": "significantly more natural",
+     "t": 146.18
+    }
+   ],
+   "t0": 134.64,
+   "t1": 161.2
+  },
+  {
+   "id": "s11",
+   "chapter": "Distractions & Product Identity Crisis",
+   "canvas": "new",
+   "text": "With Anthropic dominating the narrative, everyone expected OpenAI to turn things around at DevDay. Hyped as the event that would save OpenAI's standing, expectations were sky-high for a revolutionary frontier model announcement.",
+   "elements": [
+    {
+     "id": "anth",
+     "type": "text",
+     "text": "Anthropic",
+     "x": 15315.3,
+     "y": 330,
+     "size": 76,
+     "color": "green",
+     "cue": "Anthropic dominating",
+     "t": 162.08
+    },
+    {
+     "id": "domu",
+     "type": "underline",
+     "x": 15135.3,
+     "y": 385,
+     "w": 380,
+     "color": "green",
+     "cue": "Anthropic dominating",
+     "t": 162.11
+    },
+    {
+     "id": "ev_cutDD",
+     "type": "image",
+     "asset": "devday_community",
+     "x": 16945.3,
+     "y": 407.1,
+     "w": 520,
+     "draw": "spawn",
+     "t": 165.83
+    },
+    {
+     "id": "ev_cutDD_p0",
+     "type": "pointer",
+     "at": [
+      17064.87058403074,
+      276.1
+     ],
+     "dir": "left",
+     "hold": 2.0,
+     "scale": 1.0,
+     "t": 166.03
+    },
+    {
+     "id": "axD",
+     "type": "axis",
+     "x": 15075.3,
+     "y": 1050,
+     "w": 1440,
+     "color": "white",
+     "cue": "sky-high",
+     "ticks": [
+      {
+       "t": 0.0,
+       "label": "Sep 1"
+      },
+      {
+       "t": 0.0,
+       "label": "Nov 1"
+      }
+     ],
+     "t": 171.09
+    },
+    {
+     "id": "dDD",
+     "type": "dot",
+     "x": 15736.3,
+     "y": 720,
+     "r": 14,
+     "color": "yellow",
+     "cue": "revolutionary frontier model",
+     "t": 172.33
+    },
+    {
+     "id": "lDD",
+     "type": "text",
+     "text": "DevDay",
+     "x": 15736.3,
+     "y": 640,
+     "size": 56,
+     "color": "yellow",
+     "cue": "revolutionary frontier model",
+     "t": 172.3
+    }
+   ],
+   "t0": 161.2,
+   "t1": 174.75
+  },
+  {
+   "id": "s12",
+   "chapter": "Distractions & Product Identity Crisis",
+   "canvas": "continue",
+   "text": "Instead, the keynote delivered a series of underwhelming announcements. They unveiled \"Dots,\" a feature that arrived light-years behind competing tools like Grok bot and Claude Duet. Rather than doubling down on raw model intelligence and core infrastructure, OpenAI appeared completely distracted by product side quests.",
+   "elements": [
+    {
+     "id": "und",
+     "type": "text",
+     "text": "underwhelming",
+     "x": 15795.3,
+     "y": 300,
+     "size": 78,
+     "color": "coral",
+     "cue": "underwhelming announcements",
+     "t": 176.88
+    },
+    {
+     "id": "dots",
+     "type": "text",
+     "text": "Dots",
+     "x": 15916.3,
+     "y": 560,
+     "size": 70,
+     "color": "yellow",
+     "cue": "Dots",
+     "t": 179.05
+    },
+    {
+     "id": "ev_cutDuet",
+     "type": "image",
+     "asset": "duet",
+     "x": 16945.3,
+     "y": 762.1,
+     "w": 520,
+     "draw": "spawn",
+     "t": 181.82
+    },
+    {
+     "id": "ev_cutDuet_p0",
+     "type": "pointer",
+     "at": [
+      17038.87058403074,
+      762.1
+     ],
+     "dir": "left",
+     "hold": 2.0,
+     "scale": 1.0,
+     "t": 182.02
+    },
+    {
+     "id": "dDuet",
+     "type": "dot",
+     "x": 16256.3,
+     "y": 720,
+     "r": 14,
+     "color": "magenta",
+     "cue": "Claude Duet",
+     "t": 183.5
+    },
+    {
+     "id": "lDuet",
+     "type": "text",
+     "text": "Duet: Oct 21",
+     "x": 16256.3,
+     "y": 640,
+     "size": 50,
+     "color": "magenta",
+     "cue": "Claude Duet",
+     "t": 183.47
+    },
+    {
+     "id": "lt",
+     "type": "text",
+     "text": "light-years behind",
+     "x": 15795.3,
+     "y": 150,
+     "size": 66,
+     "color": "coral",
+     "cue": "light-years behind",
+     "t": 180.71
+    },
+    {
+     "id": "sideq",
+     "type": "text",
+     "text": "side quests",
+     "x": 16335.3,
+     "y": 880,
+     "size": 56,
+     "color": "coral",
+     "cue": "side quests",
+     "t": 190.71
+    }
+   ],
+   "t0": 174.75,
+   "t1": 191.9
+  },
+  {
+   "id": "s13",
+   "chapter": "Distractions & Product Identity Crisis",
+   "canvas": "continue",
+   "text": "They stripped away the clean, efficient Codex interface that power users loved, rebranded Codex into ChatGPT, introduced public Blogs, launched specialized verticals like GPT for Science, and pushed dozens of secondary features. Codex went from the streamlined, developer-first tool everyone praised to a bloated, directionless mess.",
+   "elements": [
+    {
+     "id": "ev_cutCM",
+     "type": "image",
+     "asset": "codex_merge",
+     "x": 17635.3,
+     "y": 407.1,
+     "w": 520,
+     "draw": "spawn",
+     "t": 196.4
+    },
+    {
+     "id": "ev_cutCM_p0",
+     "type": "pointer",
+     "at": [
+      17734.070584030742,
+      364.9
+     ],
+     "dir": "left",
+     "hold": 2.0,
+     "scale": 1.0,
+     "t": 196.6
+    },
+    {
+     "id": "bCod",
+     "type": "box",
+     "x": 15225.3,
+     "y": 480,
+     "w": 380,
+     "h": 130,
+     "label": "Codex",
+     "size": 52,
+     "color": "green",
+     "label_color": "green",
+     "cue": "Codex interface",
+     "t": 193.8
+    },
+    {
+     "id": "bChat",
+     "type": "box",
+     "x": 16095.3,
+     "y": 420,
+     "w": 380,
+     "h": 130,
+     "label": "ChatGPT",
+     "size": 52,
+     "color": "white",
+     "label_color": "white",
+     "cue": "rebranded Codex into ChatGPT",
+     "t": 196.28
+    },
+    {
+     "id": "arCC",
+     "type": "arrow",
+     "from": [
+      15705.3,
+      215
+     ],
+     "to": [
+      16085.3,
+      215
+     ],
+     "color": "green",
+     "cue": "rebranded Codex into ChatGPT",
+     "t": 196.28
+    },
+    {
+     "id": "ptrC",
+     "type": "pointer",
+     "at": [
+      16095.3,
+      392
+     ],
+     "dir": "down",
+     "hold": 1.6,
+     "cue": "pushed dozens of secondary features",
+     "t": 203.08
+    },
+    {
+     "id": "bloat",
+     "type": "text",
+     "text": "bloated",
+     "x": 15795.3,
+     "y": 820,
+     "size": 84,
+     "color": "coral",
+     "cue": "bloated",
+     "t": 209.35
+    },
+    {
+     "id": "dirm",
+     "type": "text",
+     "text": "directionless mess",
+     "x": 15795.3,
+     "y": 960,
+     "size": 60,
+     "color": "coral",
+     "cue": "directionless mess",
+     "t": 209.97
+    }
+   ],
+   "t0": 191.9,
+   "t1": 211.84
+  },
+  {
+   "id": "s14",
+   "chapter": "The Sol/Astra Generation",
+   "canvas": "new",
+   "text": "To be fair, OpenAI didn't give up on flagship models entirely. They attempted to strike back with the GPT-6.1 Sol and GPT-6.2 Sol/Astra model families. But the execution was severely flawed.",
+   "elements": [
+    {
+     "id": "ax5",
+     "type": "axis",
+     "x": 18112.9,
+     "y": 700,
+     "w": 1440,
+     "color": "white",
+     "cue": "strike back",
+     "ticks": [
+      {
+       "t": 0.0,
+       "label": "Sep 3"
+      },
+      {
+       "t": 0.0,
+       "label": "Sep 29"
+      },
+      {
+       "t": 0.0,
+       "label": "Nov 17"
+      }
+     ],
+     "t": 216.12
+    },
+    {
+     "id": "d61",
+     "type": "dot",
+     "x": 18612.9,
+     "y": 700,
+     "r": 14,
+     "color": "yellow",
+     "cue": "GPT-6.1 Sol",
+     "t": 217.0
+    },
+    {
+     "id": "l61",
+     "type": "text",
+     "text": "GPT-6.1 Sol",
+     "x": 18612.9,
+     "y": 615,
+     "size": 50,
+     "color": "yellow",
+     "cue": "GPT-6.1 Sol",
+     "t": 216.97
+    },
+    {
+     "id": "d62",
+     "type": "dot",
+     "x": 19552.9,
+     "y": 700,
+     "r": 14,
+     "color": "yellow",
+     "cue": "model families",
+     "t": 221.38
+    },
+    {
+     "id": "l62",
+     "type": "text",
+     "text": "6.2 Astra and Sol",
+     "x": 19572.9,
+     "y": 615,
+     "size": 50,
+     "color": "yellow",
+     "anchor": "r",
+     "cue": "model families",
+     "t": 221.35
+    },
+    {
+     "id": "sev",
+     "type": "text",
+     "text": "severely flawed",
+     "x": 18832.9,
+     "y": 330,
+     "size": 84,
+     "color": "coral",
+     "cue": "severely flawed",
+     "t": 223.39
+    },
+    {
+     "id": "sevu",
+     "type": "underline",
+     "x": 18512.9,
+     "y": 385,
+     "w": 640,
+     "color": "coral",
+     "cue": "severely flawed",
+     "t": 223.42
+    },
+    {
+     "id": "psev",
+     "type": "pointer",
+     "at": [
+      18832.942094010436,
+      440
+     ],
+     "dir": "up",
+     "hold": 1.4,
+     "cue": "severely flawed",
+     "t": 223.5
+    }
+   ],
+   "t0": 211.84,
+   "t1": 225.04
+  },
+  {
+   "id": "s15",
+   "chapter": "The Sol/Astra Generation",
+   "canvas": "new",
+   "text": "Users immediately reported severe behavioral issues. The Sol and Astra models frequently refused tasks, gave overly brief or lazy answers, skipped critical code blocks, and hallucinated workarounds instead of solving problems directly.",
+   "elements": [
+    {
+     "id": "ev_cutG",
+     "type": "image",
+     "asset": "gpt62_hides",
+     "x": 21592.5,
+     "y": 390.5,
+     "w": 520,
+     "draw": "spawn",
+     "t": 233.04
+    },
+    {
+     "id": "ev_cutG_p0",
+     "type": "pointer",
+     "at": [
+      21727.669366737708,
+      332.0
+     ],
+     "dir": "left",
+     "hold": 2.2,
+     "scale": 1.0,
+     "t": 233.24
+    },
+    {
+     "id": "stat",
+     "type": "text",
+     "text": "22.28% of coding tasks\nknown obstacle not disclosed",
+     "x": 20457.9,
+     "y": 300,
+     "size": 56,
+     "color": "coral",
+     "cue": "severe behavioral issues",
+     "t": 226.11
+    },
+    {
+     "id": "ref",
+     "type": "text",
+     "text": "refused tasks",
+     "x": 19917.9,
+     "y": 560,
+     "size": 60,
+     "color": "coral",
+     "cue": "refused tasks",
+     "t": 229.55
+    },
+    {
+     "id": "plz",
+     "type": "pointer",
+     "at": [
+      20457.86936673771,
+      500
+     ],
+     "dir": "down",
+     "hold": 1.4,
+     "cue": "lazy answers",
+     "t": 232.2
+    },
+    {
+     "id": "lazy",
+     "type": "text",
+     "text": "lazy answers",
+     "x": 20457.9,
+     "y": 560,
+     "size": 60,
+     "color": "coral",
+     "cue": "lazy answers",
+     "t": 232.09
+    },
+    {
+     "id": "skip",
+     "type": "text",
+     "text": "skipped code",
+     "x": 20997.9,
+     "y": 560,
+     "size": 60,
+     "color": "coral",
+     "cue": "skipped critical code",
+     "t": 232.89
+    },
+    {
+     "id": "hall",
+     "type": "text",
+     "text": "hallucinated workarounds",
+     "x": 20457.9,
+     "y": 760,
+     "size": 60,
+     "color": "coral",
+     "cue": "hallucinated workarounds",
+     "t": 234.85
+    },
+    {
+     "id": "hx",
+     "type": "cross",
+     "x": 21037.9,
+     "y": 760,
+     "size": 70,
+     "color": "coral",
+     "cue": "instead of solving",
+     "t": 236.12
+    }
+   ],
+   "t0": 225.04,
+   "t1": 238.06
+  },
+  {
+   "id": "s16",
+   "chapter": "The Sol/Astra Generation",
+   "canvas": "new",
+   "text": "The drop in reliability was so pronounced that the primary workflow for developers completely flipped. Today, instead of using GPT as the primary driver, power users rely on Claude Opus 5.5 to write and execute their main tasks—relegating OpenAI's Sol and Astra models to merely double-checking Claude's work. Even three months after its initial release, Claude Opus 5.5 remains undefeated in practical, real-world utility.",
+   "elements": [
+    {
+     "id": "flip",
+     "type": "text",
+     "text": "workflow flipped",
+     "x": 22569.5,
+     "y": 240,
+     "size": 72,
+     "color": "white",
+     "cue": "completely flipped",
+     "t": 242.15
+    },
+    {
+     "id": "gptB",
+     "type": "box",
+     "x": 22029.5,
+     "y": 480,
+     "w": 400,
+     "h": 140,
+     "label": "GPT",
+     "size": 52,
+     "color": "white",
+     "label_color": "white",
+     "cue": "primary driver",
+     "t": 246.04
+    },
+    {
+     "id": "gx",
+     "type": "cross",
+     "x": 22229.5,
+     "y": 550,
+     "size": 120,
+     "color": "coral",
+     "cue": "primary driver",
+     "t": 246.04
+    },
+    {
+     "id": "opB",
+     "type": "box",
+     "x": 22809.5,
+     "y": 480,
+     "w": 400,
+     "h": 140,
+     "label": "Claude Opus 5.5",
+     "size": 44,
+     "color": "green",
+     "label_color": "green",
+     "cue": "Claude Opus 5.5 to write",
+     "t": 248.76
+    },
+    {
+     "id": "rel24",
+     "type": "text",
+     "text": "released Sep 22",
+     "x": 23009.5,
+     "y": 420,
+     "size": 44,
+     "color": "magenta",
+     "cue": "initial release",
+     "t": 259.21
+    },
+    {
+     "id": "opc",
+     "type": "circle",
+     "x": 23009.5,
+     "y": 550,
+     "rx": 260,
+     "ry": 110,
+     "color": "green",
+     "cue": "Claude Opus 5.5 remains",
+     "t": 260.02
+    },
+    {
+     "id": "opu",
+     "type": "underline",
+     "x": 22809.5,
+     "y": 690,
+     "w": 400,
+     "color": "green",
+     "cue": "real-world utility",
+     "t": 263.65
+    },
+    {
+     "id": "chk",
+     "type": "box",
+     "x": 22809.5,
+     "y": 760,
+     "w": 400,
+     "h": 130,
+     "label": "GPT checks",
+     "size": 48,
+     "color": "yellow",
+     "label_color": "yellow",
+     "cue": "double-checking",
+     "t": 256.0
+    },
+    {
+     "id": "arDn",
+     "type": "arrow",
+     "from": [
+      23009.484982726535,
+      625
+     ],
+     "to": [
+      23009.484982726535,
+      750
+     ],
+     "color": "yellow",
+     "cue": "double-checking",
+     "t": 256.0
+    }
+   ],
+   "t0": 238.06,
+   "t1": 265.91
+  },
+  {
+   "id": "s17",
+   "chapter": "Conclusion",
+   "canvas": "new",
+   "text": "OpenAI's decline wasn't caused by a single bad decision, but by a domino effect: over-promising with free resets, running out of compute, shipping distracted side projects, and losing the frontier model edge to Anthropic.",
+   "elements": [
+    {
+     "id": "dom",
+     "type": "text",
+     "text": "domino effect",
+     "x": 24078.6,
+     "y": 260,
+     "size": 84,
+     "color": "yellow",
+     "cue": "domino effect",
+     "t": 270.3
+    },
+    {
+     "id": "d1",
+     "type": "box",
+     "x": 23458.6,
+     "y": 400,
+     "w": 280,
+     "h": 130,
+     "label": "free resets",
+     "size": 46,
+     "color": "white",
+     "label_color": "white",
+     "cue": "free resets",
+     "t": 272.38
+    },
+    {
+     "id": "a1",
+     "type": "arrow",
+     "from": [
+      23748.6,
+      465
+     ],
+     "to": [
+      23828.6,
+      465
+     ],
+     "color": "green",
+     "cue": "over-promising",
+     "t": 271.4
+    },
+    {
+     "id": "d2",
+     "type": "box",
+     "x": 23628.6,
+     "y": 730,
+     "w": 280,
+     "h": 130,
+     "label": "compute",
+     "size": 46,
+     "color": "white",
+     "label_color": "white",
+     "cue": "running out of compute",
+     "t": 273.6
+    },
+    {
+     "id": "a2",
+     "type": "arrow",
+     "from": [
+      23918.6,
+      795
+     ],
+     "to": [
+      23998.6,
+      795
+     ],
+     "color": "green",
+     "cue": "shipping distracted",
+     "t": 274.84
+    },
+    {
+     "id": "d3",
+     "type": "box",
+     "x": 24398.6,
+     "y": 340,
+     "w": 280,
+     "h": 130,
+     "label": "side projects",
+     "size": 46,
+     "color": "white",
+     "label_color": "white",
+     "cue": "side projects",
+     "t": 275.68
+    },
+    {
+     "id": "a3",
+     "type": "arrow",
+     "from": [
+      24688.6,
+      405
+     ],
+     "to": [
+      24768.6,
+      405
+     ],
+     "color": "green",
+     "cue": "losing the frontier",
+     "t": 277.0
+    },
+    {
+     "id": "d4",
+     "type": "box",
+     "x": 24598.6,
+     "y": 520,
+     "w": 280,
+     "h": 130,
+     "label": "frontier edge",
+     "size": 46,
+     "color": "coral",
+     "label_color": "coral",
+     "cue": "frontier model edge",
+     "t": 277.52
+    },
+    {
+     "id": "eg",
+     "type": "text",
+     "text": "to Anthropic",
+     "x": 24738.6,
+     "y": 720,
+     "size": 60,
+     "color": "green",
+     "cue": "to Anthropic",
+     "t": 278.47
+    }
+   ],
+   "t0": 265.91,
+   "t1": 279.57
+  },
+  {
+   "id": "s18",
+   "chapter": "Conclusion",
+   "canvas": "continue",
+   "text": "That wraps it up for today's breakdown! If you want to dive deeper into how Anthropic engineered Claude Opus 5.5 to win the AI wars in the first place, make sure to hit that Subscribe button and turn on notifications so you don't miss the next video. Thanks for watching, and see you in the next one!",
+   "elements": [
+    {
+     "id": "win",
+     "type": "text",
+     "text": "who won the AI wars?",
+     "x": 24078.6,
+     "y": 410,
+     "size": 66,
+     "color": "white",
+     "cue": "win the AI wars",
+     "t": 286.08
+    },
+    {
+     "id": "wu",
+     "type": "underline",
+     "x": 23738.6,
+     "y": 340,
+     "w": 680,
+     "color": "yellow",
+     "cue": "win the AI wars",
+     "t": 286.11
+    },
+    {
+     "id": "eng",
+     "type": "text",
+     "text": "how Anthropic engineered Opus 5.5",
+     "x": 24078.6,
+     "y": 620,
+     "size": 56,
+     "color": "green",
+     "cue": "engineered Claude Opus 5.5",
+     "t": 283.72
+    },
+    {
+     "id": "engc",
+     "type": "circle",
+     "x": 23868.6,
+     "y": 830,
+     "rx": 520,
+     "ry": 70,
+     "color": "green",
+     "cue": "engineered Claude Opus 5.5",
+     "t": 283.75
+    },
+    {
+     "id": "nxt",
+     "type": "text",
+     "text": "next video",
+     "x": 24078.6,
+     "y": 820,
+     "size": 60,
+     "color": "white",
+     "cue": "next video",
+     "t": 292.18
+    },
+    {
+     "id": "see",
+     "type": "text",
+     "text": "see you in the next one",
+     "x": 24078.6,
+     "y": 920,
+     "size": 52,
+     "color": "yellow",
+     "cue": "see you in the next one",
+     "t": 294.03
+    }
+   ],
+   "t0": 279.57,
+   "t1": 295.49
+  }
+ ]
+}
