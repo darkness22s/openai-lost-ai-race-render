@@ -1,4 +1,4 @@
-name: render-landscape-v9
+name: render-landscape-v10
 
 on:
   workflow_dispatch:
@@ -32,14 +32,14 @@ jobs:
           cat v9/work/voice_v4_trimmed.wav.part* > v9/work/voice_v4_trimmed.wav
           (cd v9/work && sha256sum -c voice_v4_trimmed.wav.sha256)
 
-      - name: Render landscape v9 (1280x720)
+      - name: Render landscape v10 (1920x1080, ss=2)
         run: |
           mkdir -p out
-          python v9/work/engine_v9/render_v2.py v9/storyboard_v9.timed.json v9/work/voice_v4_trimmed.wav out/openai-lost-ai-race_v9.mp4 1280 720 2 0
+          python v9/work/engine_v9/render_v2.py v10/storyboard_v10.timed.json v9/work/voice_v4_trimmed.wav out/openai-lost-ai-race_v10.mp4 1920 1080 2 0
 
       - uses: actions/upload-artifact@v4
         with:
-          name: landscape-v9
-          path: out/openai-lost-ai-race_v9.mp4
+          name: landscape-v10
+          path: out/openai-lost-ai-race_v10.mp4
           if-no-files-found: error
           retention-days: 14
