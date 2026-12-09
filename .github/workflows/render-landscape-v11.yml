@@ -1,0 +1,45 @@
+name: render-landscape-v11
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "numpy" "pillow>=10.1"
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+          ffmpeg -version | head -1
+
+      - name: Join voice v4 parts and check sha256
+        run: |
+          cat v9/work/voice_v4_trimmed.wav.part* > v9/work/voice_v4_trimmed.wav
+          (cd v9/work && sha256sum -c voice_v4_trimmed.wav.sha256)
+
+      - name: Render landscape v11 (1920x1080, ss=2)
+        run: |
+          mkdir -p out
+          python v11/work/engine_v11/render_v2.py v11/storyboard_v11.timed.json v9/work/voice_v4_trimmed.wav out/openai-lost-ai-race_v11.mp4 1920 1080 2 0
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: landscape-v11
+          path: out/openai-lost-ai-race_v11.mp4
+          if-no-files-found: error
+          retention-days: 14
